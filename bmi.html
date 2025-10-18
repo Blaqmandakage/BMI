@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="bmi.css" />
+    <title>BMI</title>
+  </head>
+  <body>
+    <h1>BMI Calculator</h1>
+    <div class="container">
+      <div class="container-bmi">
+        <div class="bmi-height">
+          <span> Mass in Kg: </span>
+          <input
+            type="text"
+            placeholder="e.g 75"
+            class="input-increase js-input-increase-mass"
+          />
+        </div>
+        <div class="bmi-metres">
+          <span>Height in meters:</span>
+          <input
+            type="text"
+            placeholder="e.g 1.8"
+            class="input-increase js-input-increase-height"
+          />
+        </div>
+        <div class="button-calculate">
+          <button class="js-calcualte">calculate</button>
+        </div>
+      </div>
+    </div>
+    <div class="total-result">
+      <div class="result js-result">Normal</div>
+    </div>
+    <script src="bmi.js"></script>
+  </body>
+</html>
