@@ -10,7 +10,7 @@ const saveData = () => {
   console.log(bmiMassValue);
   let bmiHeightValue = Number(bmiHeight.value);
   console.log(bmiHeightValue);
-  const total = (bmiMassValue / (bmiHeightValue * 2)).toFixed(2);
+  const total = (bmiMassValue / (bmiHeightValue * bmiHeightValue)).toFixed(2);
   console.log(total);
   let jsResult = document.querySelector(".js-result");
   if (total < 20) {
@@ -18,7 +18,7 @@ const saveData = () => {
     jsResult.innerHTML = `According to your BMI (${total}) you are underweight.`;
   } else if (total > 20 && total <= 24.5) {
     jsResult.style.background = "green";
-    jsResult.innerHTML = `According to Your BMI (${total}) your weight is within health range `;
+    jsResult.innerHTML = `According to Your BMI (${total}) your weight is within healthy range `;
   } else {
     jsResult.style.background = "red";
     jsResult.innerHTML = `According to your BMI (${total}) you are overweighted`;
