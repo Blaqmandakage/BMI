@@ -16,7 +16,7 @@ const saveData = () => {
   if (total < 20) {
     jsResult.style.background = "yellow";
     jsResult.innerHTML = `According to your BMI (${total}) you are underweight.`;
-  } else if (total > 20 && total <= 24.5) {
+  } else if (total > 20 && total <= 26) {
     jsResult.style.background = "green";
     jsResult.innerHTML = `According to Your BMI (${total}) your weight is within healthy range `;
   } else {
