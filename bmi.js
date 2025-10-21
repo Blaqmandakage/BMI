@@ -10,7 +10,7 @@ const saveData = () => {
   console.log(bmiMassValue);
   let bmiHeightValue = Number(bmiHeight.value);
   console.log(bmiHeightValue);
-  const total = (bmiMassValue / (bmiHeightValue * 2)).toFixed(2);
+  const total = (bmiMassValue / (bmiHeightValue * bmiHeightValue)).toFixed(2);
   console.log(total);
   let jsResult = document.querySelector(".js-result");
   if (total < 20) {
